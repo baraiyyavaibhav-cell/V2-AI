@@ -1,0 +1,6 @@
+{
+  "name": "Synergy AI",
+  "description": "Ultimate Multi-AI Orchestrator combining ChatGPT, Gemini, Claude, Perplexity, Midjourney, Sora, and ElevenLabs into unified multi-perspective solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
